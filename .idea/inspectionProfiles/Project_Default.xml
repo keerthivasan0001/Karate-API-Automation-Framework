@@ -1,0 +1,38 @@
+<component name="InspectionProjectProfileManager">
+  <profile version="1.0">
+    <option name="myName" value="Project Default" />
+    <inspection_tool class="VulnerableLibrariesLocal" enabled="true" level="WARNING" enabled_by_default="true">
+      <option name="isIgnoringEnabled" value="true" />
+      <option name="ignoredModules">
+        <list>
+          <option value="Karate-API-Automation" />
+          <option value="Karate-API-Automation" />
+          <option value="Karate-API-Automation" />
+          <option value="Karate-API-Automation" />
+          <option value="Karate-API-Automation" />
+          <option value="Karate-API-Automation" />
+        </list>
+      </option>
+      <option name="ignoredPackages">
+        <list>
+          <option value="org.thymeleaf:thymeleaf:3.1.2.RELEASE" />
+          <option value="ognl:ognl:3.3.4" />
+          <option value="com.linecorp.armeria:armeria:1.33.4" />
+          <option value="com.fasterxml.jackson.core:jackson-core:2.19.2" />
+          <option value="com.linecorp.armeria:armeria:1.25.2" />
+          <option value="com.fasterxml.jackson.core:jackson-core:2.15.2" />
+        </list>
+      </option>
+      <option name="ignoredReasons">
+        <list>
+          <option value="Fixed in branch" />
+          <option value="Fixed in branch" />
+          <option value="Not exploitable" />
+          <option value="Fixed in branch" />
+          <option value="Fixed in branch" />
+          <option value="In progress" />
+        </list>
+      </option>
+    </inspection_tool>
+  </profile>
+</component>
